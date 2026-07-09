@@ -110,5 +110,21 @@ public class Question1 {
 //        }
 
 
+                                // Question 10
+        /*
+        From a list of Integer, find the frequency of each element in a list
+         */
+
+//        List<Integer> list = Arrays.asList(3, 2, 4, 4, 1, 2, 1, 1, 1, 5, 6, 5);
+//
+//        Map<Integer, Long> result = list.stream()
+//                .collect(Collectors.groupingBy(ele -> ele,
+//                        Collectors.counting()));
+//
+//        System.out.println(result);
+
+
+
+
     }
 }

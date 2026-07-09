@@ -87,18 +87,42 @@ public class Employee {
 
          */
 
-        List<Employee> result = employees.stream()
-                .sorted((emp1, emp2) -> {
-                    if (emp1.getSalary() > emp2.getSalary()) {
-                        return 1;
-                    } else if (emp1.getSalary() < emp2.getSalary()) {
-                        return -1;
-                    } else {
-                        return emp1.getName().compareTo(emp2.getName());
-                    }
-                })
-                .collect(Collectors.toList());
+//        List<Employee> result = employees.stream()
+//                .sorted((emp1, emp2) -> {
+//                    if (emp1.getSalary() > emp2.getSalary()) {
+//                        return 1;
+//                    } else if (emp1.getSalary() < emp2.getSalary()) {
+//                        return -1;
+//                    } else {
+//                        return emp1.getName().compareTo(emp2.getName());
+//                    }
+//                })
+//                .collect(Collectors.toList());
+//
+//        System.out.println("\n "+ result);
 
-        System.out.println("\n "+ result);
+
+
+                         // Question - 11
+        /*
+        Given a list of employees, count how many employees are in each department
+
+         */
+
+//        Map<String, Long> result = employees.stream()
+//                .collect(Collectors.groupingBy(Employee::getDepartment,
+//                        Collectors.counting()));
+//        System.out.println(result);
+
+
+                                // Question 13
+        /*
+        Given a list of employees, Find the average salary of employees in each department
+
+         */
+
+        for(var emp : employees){
+            System.out.println(emp);
+        }
     }
 }
