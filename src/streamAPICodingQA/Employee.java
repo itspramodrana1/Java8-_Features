@@ -56,7 +56,17 @@ public class Employee {
                                // Question 7
         /*
         Q7) From a list of employees, find the first employee whose salary is greater than 50000.
-
+                      List<Employee> employees = new ArrayList<>(Arrays.asList(
+                new Employee("Abhishek", "IT", 50000),
+                new Employee("Ankit", "IT", 70000),
+                new Employee("Rahul", "HR", 40000),
+                new Employee("Tina", "HR", 45000),
+                new Employee("Esha", "Finance", 60000),
+                new Employee("Naman", "Finance", 55000),
+                new Employee("Sachit", "IT", 80000),
+                new Employee("Pushp", "Marketing", 50000),
+                new Employee("Sumit", "Marketing", 52000)
+        ));
          */
 
 //        Optional<Employee> result = employees.stream()
@@ -121,8 +131,57 @@ public class Employee {
 
          */
 
-        for(var emp : employees){
-            System.out.println(emp);
-        }
+//        Map<String, Double> result = employees.stream()
+//                .collect(Collectors.groupingBy(emp -> emp.getDepartment(),
+//                        Collectors.averagingInt(emp -> emp.getSalary())));
+//
+//        System.out.println(result);
+
+
+                                  // Question 14
+        /*
+        Given a list of employees, Find the highest paid employee in each department.
+                     List<Employee> employees = new ArrayList<>(Arrays.asList(
+                new Employee("Abhishek", "IT", 50000),
+                new Employee("Ankit", "IT", 70000),
+                new Employee("Rahul", "HR", 40000),
+                new Employee("Tina", "HR", 45000),
+                new Employee("Esha", "Finance", 60000),
+                new Employee("Naman", "Finance", 55000),
+                new Employee("Sachit", "IT", 80000),
+                new Employee("Pushp", "Marketing", 50000),
+                new Employee("Sumit", "Marketing", 52000)
+        ));
+         */
+//        Map<String, Optional<Employee>> result = employees.stream()
+//                .collect(Collectors.groupingBy(emp -> emp.getDepartment(),
+//                        Collectors.maxBy(Comparator.comparingInt(emp -> emp.getSalary()))));
+//
+//        System.out.println(result);
+
+
+
+
+                                    // Question 15
+         /*
+        Given a list of employees,Convert the list into a comma-separated string of Employees names.
+                     List<Employee> employees = new ArrayList<>(Arrays.asList(
+                new Employee("Abhishek", "IT", 50000),
+                new Employee("Ankit", "IT", 70000),
+                new Employee("Rahul", "HR", 40000),
+                new Employee("Tina", "HR", 45000),
+                new Employee("Esha", "Finance", 60000),
+                new Employee("Naman", "Finance", 55000),
+                new Employee("Sachit", "IT", 80000),
+                new Employee("Pushp", "Marketing", 50000),
+                new Employee("Sumit", "Marketing", 52000)
+        ));
+         */
+
+        String result = employees.stream()
+                .map(emp -> emp.getName())
+                .collect(Collectors.joining(","));
+        System.out.println(result);
+
     }
 }
